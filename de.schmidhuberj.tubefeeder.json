@@ -4,7 +4,8 @@
     "runtime-version": "51",
     "sdk": "org.gnome.Sdk",
     "sdk-extensions": [
-        "org.freedesktop.Sdk.Extension.rust-stable"
+        "org.freedesktop.Sdk.Extension.rust-stable",
+        "org.freedesktop.Sdk.Extension.llvm22"
     ],
     "add-extensions": {
         "com.github.rafostar.Clapper.Enhancers": {
@@ -32,7 +33,8 @@
         "--env=PATH=/app/bin:/usr/bin:/app/python/site-packages/bin:/app/extensions/clapper/enhancers/python/site-packages/bin"
     ],
     "build-options": {
-        "append-path": "/usr/lib/sdk/rust-stable/bin",
+        "append-path": "/usr/lib/sdk/rust-stable/bin:/usr/lib/sdk/llvm22/bin",
+        "prepend-ld-library-path": "/usr/lib/sdk/llvm22/lib",
         "env": {
             "CARGO_HOME": "/run/build/tubefeeder/cargo",
             "RUST_BACKTRACE": "1"
@@ -56,8 +58,8 @@
                 {
                     "type": "archive",
                     "archive-type": "tar-xz",
-                    "url": "https://gitlab.com/api/v4/projects/48404603/packages/generic/pipeline/4.1.3/tubefeeder-4.1.3.tar.xz",
-                    "sha256": "987634945064b05d47436213e13668c477ccd134984d8aeebbcf725089433c4a"
+                    "url": "https://gitlab.com/api/v4/projects/48404603/packages/generic/pipeline/4.1.4/tubefeeder-4.1.4.tar.xz",
+                    "sha256": "ca87208bd3cbd2b0de615ff02ffa75627541119ba331ffec99ed271ad0033e1c"
                 }
             ]
         }
